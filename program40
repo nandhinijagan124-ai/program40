@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    float rent, food, utilities, transport, other, total;
+
+    printf("Enter monthly rent: ");
+    scanf("%f", &rent);
+
+    printf("Enter food expenses: ");
+    scanf("%f", &food);
+
+    printf("Enter utilities expenses: ");
+    scanf("%f", &utilities);
+
+    printf("Enter transport expenses: ");
+    scanf("%f", &transport);
+
+    printf("Enter other expenses: ");
+    scanf("%f", &other);
+
+    total = rent + food + utilities + transport + other;
